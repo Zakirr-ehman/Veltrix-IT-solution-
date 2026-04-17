@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login & Signup</title>
+  <link rel="stylesheet" href="task.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Login Form -->
+  <div id="loginForm">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Enter Email"><br>
+    <input type="password" id="loginPassword" placeholder="Enter Password"><br>
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <a onclick="showSignup()">Signup</a></p>
+  </div>
+
+  <!-- Signup Form -->
+  <div id="signupForm" class="hidden">
+    <h2>Signup</h2>
+    <input type="text" id="name" placeholder="Enter Name"><br>
+    <input type="email" id="signupEmail" placeholder="Enter Email"><br>
+    <input type="password" id="signupPassword" placeholder="Enter Password"><br>
+    <button onclick="signup()">Signup</button>
+    <p>Already have an account? <a onclick="showLogin()">Login</a></p>
+  </div>
+
+</div>
+
+<script src="task.js"></script>
+</body>
+</html>
